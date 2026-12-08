@@ -12,3 +12,15 @@ status codes:-
 400 - bad request (error)
 404 - server cannot find the requested resource
 500 - internal server error
+
+Token is divided into 3 parts:- 
+Header
+Payload
+Signature
+
+FastAPI function	Extracts data from
+Header()	         HTTP request headers
+Query()	                 URL query parameters
+Path()	                 URL path parameters
+Body()	                 Request body
+Cookie()	         Cookies
